@@ -1,35 +1,50 @@
-# JoyfeGame
+<h1 align="center">Hola, soy Ángel 👋</h1>
+<p align="center"><b>Desarrollador Full Stack · .NET · Angular · React</b><br>Madrid, España</p>
 
-Es un juego en el que podemos usar su propia moneda ficticia, llamada JOY, que va vinculada a la red de pruebas Sepolia.
+---
 
-Una vez en el juego, como usuario te puedes registrar con un nick, comprar JOY, comprar ítems y regalarlos a otros usuarios. Crear ítems y activarlos o desactivarlos solo lo puede hacer el owner.
+Desarrollador full stack con experiencia en **software sanitario** (C#, .NET y React) y una base sólida en **sistemas, redes y cloud**. Me gusta construir aplicaciones fiables, con buen código y una interfaz cuidada.
 
-## Contratos
+- 💼 Desarrollador Full Stack eHealth en **PRHOINSA** (2025 – 2026)
+- 🎓 Estudiando el **CFGS en Desarrollo de Aplicaciones Web (DAW)**; ya titulado en DAM y SMR
+- 📜 Más de 12 certificaciones: **Cisco CCNA**, **AWS Cloud Architecting**, **Red Hat RH124**, Ethical Hacker…
+- 🌍 Español nativo · Inglés B2 (certificado)
 
-### JoyfeToken
+### 🛠️ Stack
 
-JoyfeToken es la moneda del juego, con la que se pueden comprar ítems y realizar transacciones entre usuarios.
+**Lenguajes**
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-[ESCRIBE AQUÍ, CON TUS PALABRAS, QUIÉN ES EL ÚNICO QUE PUEDE CREAR JOY Y POR QUÉ EL OWNER NO PUEDE]
+**Frontend**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### JoyfeWhitelist
+**Backend y bases de datos**
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-JoyfeWhitelist básicamente admite jugadores o banea del juego a determinados usuarios. Cada dirección tiene tres estados (un enum): SinRegistrar, cuando no tiene nada asignado; Permitida; o Baneada.
+**Sistemas, cloud y herramientas**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### JoyfeGame
+### 🚀 Proyectos destacados
 
-Para que los contratos funcionen juntos, al desplegar JoyfeGame le pasé las direcciones de los otros dos contratos (JoyfeToken y JoyfeWhitelist) para integrarlos. Después hice setMinter en JoyfeToken, que le da permiso a JoyfeGame para mintear los JOY, y setGame en JoyfeWhitelist, para que pueda permitir y banear jugadores.
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [P1-dealership-api](https://github.com/angelburgosdev/P1-dealership-api) | API REST para la gestión de un concesionario | Java · Spring Boot |
+| [joyfegame](https://github.com/angelburgosdev/joyfegame) | Proyecto Web3 con smart contracts desplegados en la red de pruebas Sepolia | Solidity |
 
-Hay que hacer approve antes de comprar un ítem para dar permiso a JoyfeGame a coger de la cuenta del jugador los JOY correspondientes al precio del ítem.
+### 📫 Contacto
 
-## Retirada automática del ETH
-
-El owner establece un límite de ETH al desplegar el contrato. JoyfeGame va recopilando el ETH que pagan los jugadores y, cuando llega a ese límite, se lo envía automáticamente al owner.
-
-No hace falta ningún programa externo porque la comprobación está dentro de la función comprarTokens, y se hace justo cuando el jugador envía ETH, que es el único momento en el que el saldo puede subir.
-
-En las pruebas he usado un umbral de 0,01 ETH porque en Sepolia el faucet da muy poco ETH al día, así era más sencillo probarlo. En producción sería 10 ETH.
-
-## Funcionalidad libre: regalar ítems
-
-Además cuenta con la función regalarItem, en la que introduces la dirección del otro usuario, seleccionas el id del ítem que quieres regalar y listo.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%A1ngel-burgos-sobas)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:burgos00611@gmail.com)
