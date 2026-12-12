@@ -36,14 +36,7 @@ Desarrollador full stack con experiencia en **software sanitario** (C#, .NET y R
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=flat-square&logo=redhat&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### 🚀 Proyectos destacados
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| [P1-dealership-api](https://github.com/angelburgosdev/P1-dealership-api) | API REST para la gestión de un concesionario | Java · Spring Boot |
-| [joyfegame](https://github.com/angelburgosdev/joyfegame) | Proyecto Web3 con smart contracts desplegados en la red de pruebas Sepolia | Solidity |
-
+|
 ### 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%A1ngel-burgos-sobas)
